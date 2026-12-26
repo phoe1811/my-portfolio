@@ -1,1 +1,3 @@
-
+# Dec 26
+I started making it and I till now I have added a basic Home section and about me section and firstly I will complete my html fully which will take time as I am hit try by firstly using function and then checking it by using integrated browser of VS code.
+ok let's go.

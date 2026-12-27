@@ -4,3 +4,6 @@ ok let's go.
 
 
 I am back right now I added About me 
+
+# 27 DEc
+I have added skills and my experience section.

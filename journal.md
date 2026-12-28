@@ -20,5 +20,9 @@ started css and working with it
 
 # again
 
-now I am focusing on making my web looking more modernized
+now I am focusing on making my web looking more modernized.
+
+@again
+
+Hey after thinking a lot I thought my portfolio web should be in pages I mean yeah it should be like this everyone will go for that , I don't know why I thought to expand everything on one single page ok no issues I will work in right way now.
 

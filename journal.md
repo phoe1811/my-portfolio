@@ -17,3 +17,8 @@ completed Html and started Css
 
 # today again
 started css and working with it
+
+# again
+
+now I am focusing on making my web looking more modernized
+

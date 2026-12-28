@@ -25,4 +25,5 @@ now I am focusing on making my web looking more modernized.
 @again
 
 Hey after thinking a lot I thought my portfolio web should be in pages I mean yeah it should be like this everyone will go for that , I don't know why I thought to expand everything on one single page ok no issues I will work in right way now.
-
+@@@@
+Hey an important decision firstly I was thinking to complete it today but now I have thought to make it more professional and futuristic So it will take some time but now I think it's going to be wonderful I think.

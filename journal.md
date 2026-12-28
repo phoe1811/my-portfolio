@@ -7,3 +7,7 @@ I am back right now I added About me
 
 # 27 DEc
 I have added skills and my experience section.
+
+# 28 DEC
+
+I have added contact me section and my experience section till now

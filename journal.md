@@ -18,6 +18,12 @@ completed Html and started Css
 # today again
 started css and working with it
 
+
+
+@again
+
+
+just completed index.html I have given a break to css as I was going for help of Ai and I don't want to do that.
 # again
 
 now I am focusing on making my web looking more modernized.

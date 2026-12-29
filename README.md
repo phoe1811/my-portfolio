@@ -15,7 +15,9 @@ I have made my portfolio for first time and I know it's not that much good but I
 
  Explore my github it does not have awesome project but have some you may likel.
  
-AI helped me with : 
+
+
+# AI helped me with : 
 
 Getting suggestions for website structure and design.
 
